@@ -1,0 +1,14 @@
+type: RectCrafter
+name: Demo Plus Press
+shape: [
+  ".X."
+  "XXX"
+  ".X."
+]
+craftTime: 60
+outputItem: graphite/2
+consumes: {
+  items: ["coal/4"]
+}
+requirements: ["copper/60", "lead/30"]
+category: crafting

@@ -1,0 +1,10 @@
+# Demo blocks: delete the content/blocks and sprites folders to use the mod as a pure library.
+type: RectDrill
+name: Demo Drill 3x4
+width: 3
+height: 4
+tier: 3
+drillTime: 400
+itemCapacity: 30
+requirements: ["copper/60", "lead/40"]
+category: production

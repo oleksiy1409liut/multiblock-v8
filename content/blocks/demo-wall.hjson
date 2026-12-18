@@ -1,0 +1,6 @@
+type: RectWall
+name: Demo Wall 1x3
+width: 1
+height: 3
+requirements: ["copper/18"]
+category: defense

@@ -1,0 +1,14 @@
+type: RectCrafter
+name: Demo Silicon Plant 2x3
+width: 2
+height: 3
+craftTime: 40
+itemCapacity: 30
+hasPower: true
+outputItem: silicon/3
+consumes: {
+  power: 1.5
+  items: ["coal/2", "sand/4"]
+}
+requirements: ["copper/80", "lead/60"]
+category: crafting

@@ -1,0 +1,9 @@
+type: RectWall
+name: Demo L Wall
+shape: [
+  "X."
+  "X."
+  "XX"
+]
+requirements: ["copper/24"]
+category: defense
