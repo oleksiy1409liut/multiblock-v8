@@ -24,7 +24,13 @@ import static mindustry.Vars.*;
 /** No lambdas anywhere in this mod: they fail to load on Android. */
 public class MultiblockMod extends Mod{
     public MultiblockMod(){
-        registerTypes();
+        //a problem in here must never stop the mod from loading, so everything risky is guarded and logged
+        try{
+            registerTypes();
+        }catch(Throwable t){
+            Log.err("[multiblock] Could not register the block types.", t);
+        }
+        Log.info("[multiblock] Mod class loaded.");
 
         Events.on(TilePreChangeEvent.class, new Cons<TilePreChangeEvent>(){ @Override public void get(TilePreChangeEvent e){
             Rects.release(e.tile);
@@ -113,8 +119,12 @@ public class MultiblockMod extends Mod{
 
     @Override
     public void loadContent(){
-        registerTypes();
-        registerPollution();
+        try{
+            registerTypes();
+            registerPollution();
+        }catch(Throwable t){
+            Log.err("[multiblock] Could not register the block types.", t);
+        }
         Log.info("[multiblock] Rectangular block types are available to JSON and Java mods.");
     }
 }

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# NOTE: the demo art in sprites/ and icon.png was later edited by hand; running this script overwrites it.
 """Draws the demo sprites: width*32 x height*32 pixels, seen at rotation 0 (facing right)."""
 import os
 from PIL import Image, ImageDraw
