@@ -8,6 +8,7 @@ import arc.util.Log;
 import arc.util.serialization.JsonValue;
 import mindustry.content.Blocks;
 import mindustry.game.EventType.BlockBuildBeginEvent;
+import mindustry.game.EventType.ClientLoadEvent;
 import mindustry.game.EventType.TilePreChangeEvent;
 import mindustry.game.EventType.Trigger;
 import mindustry.game.EventType.WorldLoadEvent;
@@ -31,6 +32,10 @@ public class MultiblockMod extends Mod{
             Log.err("[multiblock] Could not register the block types.", t);
         }
         Log.info("[multiblock] Mod class loaded.");
+
+        Events.on(ClientLoadEvent.class, new Cons<ClientLoadEvent>(){ @Override public void get(ClientLoadEvent e){
+            try{ Rects.applyPreviewIcons(); }catch(Throwable t){ Log.err("[multiblock] Preview icons failed.", t); }
+        }});
 
         Events.on(TilePreChangeEvent.class, new Cons<TilePreChangeEvent>(){ @Override public void get(TilePreChangeEvent e){
             Rects.release(e.tile);

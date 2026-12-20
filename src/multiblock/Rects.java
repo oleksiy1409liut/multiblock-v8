@@ -511,6 +511,21 @@ public class Rects{
         return false;
     }
 
+    /**
+     * Uses `name-preview.png` as the icon (build menu, database, schematics) of every block of this library
+     * that has one. Without that file the game's own icon is kept.
+     */
+    public static void applyPreviewIcons(){
+        if(headless || Core.atlas == null) return;
+        for(Block b : content.blocks()){
+            if(!(b instanceof RectBlock)) continue;
+            TextureRegion r = Core.atlas.find(b.name + "-preview");
+            if(!r.found()) continue;
+            b.uiIcon = r;
+            b.fullIcon = r;
+        }
+    }
+
     public static TextureRegion placeholder(){
         return Core.atlas.find("block-2");
     }

@@ -59,6 +59,7 @@ For RectMultiCrafter, add `multicrafter` to `dependencies`.
 
 - `name.png`: width*32 x height*32 pixels, drawn facing right.
 - Turrets: `name.png` is the turret head (square, pointing up); `name-rectbase.png` is the width*32 x height*32 base.
+- `name-preview.png`: optional icon for the build menu and database (any size). Used instead of the game icon.
 - Without sprites a stretched placeholder is used.
 
 Drill range/speed scale with the footprint: a drill counts every ore tile under it. A beam drill has one

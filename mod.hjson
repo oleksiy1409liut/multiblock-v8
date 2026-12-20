@@ -2,7 +2,7 @@ name: "multiblock"
 displayName: "Multiblock"
 author: "olek"
 description: "Adds rotatable blocks of any shape and WIDTHxHEIGHT: drills, crafters, turrets, pumps, generators and more. Library for JSON and Java mods. Works with Pollution and MultiCrafter."
-version: "1.4"
+version: "1.5"
 minGameVersion: 160
 java: true
 main: "multiblock.MultiblockMod"
